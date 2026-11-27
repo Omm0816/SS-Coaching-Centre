@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>S.S Coaching Centre</title>
+<meta name="description" content="S.S Coaching Centre – small batches, daily doubt solving and live classes for Class 6 to 12.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%234c6fff'/%3E%3Cstop offset='1' stop-color='%2312163a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3ESS%3C/text%3E%3Ccircle cx='51' cy='13' r='6' fill='%23ffc933'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f6fc;--ink:#12163a;--mute:#5b6080;--line:#e1e4f0;--acc:#4c6fff;--sun:#ffc933;--mint:#1fb98a;--live:#ff4d5a;--card:#fff;
+--h:'Outfit','Segoe UI',system-ui,sans-serif;--b:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:16px/1.65 var(--b);color:var(--ink);background:var(--bg);padding-bottom:env(safe-area-inset-bottom)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:8px}
+.wrap{width:min(1160px,100% - 32px);margin-inline:auto}
+header{position:sticky;top:0;z-index:30;background:rgba(245,246,252,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.brand{display:flex;align-items:center;gap:10px;font:800 19px var(--h);text-decoration:none}
+.logo{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--acc),var(--ink));color:#fff;display:grid;place-items:center;font:700 14px var(--h);position:relative}
+.logo::after{content:"";position:absolute;top:-3px;right:-3px;width:11px;height:11px;border-radius:50%;background:var(--sun);border:2px solid var(--bg)}
+nav ul{display:flex;gap:28px;list-style:none;padding:0}
+nav a{text-decoration:none;color:var(--mute);font-weight:500;font-size:15px}
+nav a:hover{color:var(--acc)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:13px 24px;border-radius:999px;border:2px solid var(--sun);background:var(--sun);color:var(--ink);font:700 15px var(--h);text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px -10px rgba(255,201,51,.9)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.dark:hover{box-shadow:0 10px 22px -10px rgba(18,22,58,.7)}
+.btn.line{background:transparent;border-color:rgba(255,255,255,.35);color:#fff}
+#menu{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:8px 14px;font:600 14px var(--h);cursor:pointer;color:var(--ink)}
+/* hero */
+.hero{margin-top:18px;border-radius:30px;background:var(--ink);color:#fff;padding:60px 52px;display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:center;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:520px;height:520px;right:-140px;top:-180px;border-radius:50%;background:radial-gradient(circle,rgba(76,111,255,.55),transparent 68%)}
+.hero::after{content:"";position:absolute;width:340px;height:340px;left:-120px;bottom:-190px;border-radius:50%;background:radial-gradient(circle,rgba(255,201,51,.28),transparent 68%)}
+.hero>*{position:relative;z-index:1}
+.pill{display:inline-block;padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:14px;margin-bottom:20px}
+h1{font:800 clamp(36px,5.2vw,62px)/1.06 var(--h);letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--sun)}
+.lead{margin:20px 0 30px;color:#c5cbf0;font-size:18px;max-width:46ch}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+/* live */
+.live{background:#fff;color:var(--ink);border-radius:22px;padding:14px;box-shadow:0 30px 70px -30px rgba(0,0,0,.7)}
+.screen{aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:linear-gradient(135deg,#1b2160,#0d1030);color:#cfd3f5;display:grid;place-items:center;text-align:center;position:relative}
+.screen iframe,.screen video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000}
+.off{padding:20px;max-width:34ch}
+.off svg{width:44px;height:44px;margin-bottom:8px;color:var(--sun)}
+.off b{display:block;font:600 20px var(--h);color:#fff;margin-bottom:4px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 6px 4px;flex-wrap:wrap}
+.bar strong{font:700 17px var(--h)}
+.bar small{display:block;color:var(--mute)}
+.badge{display:inline-flex;align-items:center;gap:7px;padding:6px 14px;border-radius:999px;background:#eef0f9;color:var(--mute);font:700 13px var(--h)}
+.badge i{width:8px;height:8px;border-radius:50%;background:#9ba1c4}
+.badge.on{background:#ffe6e8;color:var(--live)}
+.badge.on i{background:var(--live);animation:p 1.3s infinite}
+@keyframes p{50%{opacity:.25}}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:28px 0 0}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;text-align:center}
+.stat b{display:block;font:800 32px var(--h);color:var(--acc)}
+.stat span{color:var(--mute);font-size:14px}
+section{padding:80px 0 0}
+h2{font:800 clamp(28px,3.6vw,42px)/1.12 var(--h);letter-spacing:-.015em;margin-bottom:12px}
+.sub{color:var(--mute);max-width:56ch;margin-bottom:36px;font-size:17px}
+.courses{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.course{border-radius:24px;padding:30px;transition:transform .2s}
+.course:hover{transform:translateY(-5px)}
+.course .ic{width:52px;height:52px;border-radius:16px;background:#fff;display:grid;place-items:center;font:700 24px var(--h);margin-bottom:18px}
+.course h3{font:700 23px var(--h);margin-bottom:4px}
+.course p{color:#3d4264;margin-bottom:16px}
+.course ul{list-style:none;padding:0;font-size:15px;color:#3d4264}
+.course li{padding:7px 0;border-top:1px solid rgba(18,22,58,.1)}
+.c1{background:#e3ebff}.c1 .ic{color:var(--acc)}
+.c2{background:#fff3c9}.c2 .ic{color:#c98a00}
+.c3{background:#d9f5ea}.c3 .ic{color:#0f8f68}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px;position:relative}
+.step::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--sun);font:700 17px var(--h);margin-bottom:14px}
+.step h3{font:700 20px var(--h);margin-bottom:6px}
+.step p{color:var(--mute)}
+.scroll{overflow-x:auto;border:1px solid var(--line);border-radius:20px;background:var(--card)}
+table{width:100%;border-collapse:collapse;min-width:540px}
+th,td{text-align:left;padding:16px 20px;border-bottom:1px solid var(--line)}
+tr:last-child td{border-bottom:0}
+th{font:700 15px var(--h);background:#eceffd}
+td:first-child{font-weight:600}
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.q{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.q p{margin-bottom:16px}
+.q b{font:600 15px var(--h)}.q small{display:block;color:var(--mute)}
+.stars{color:var(--sun);letter-spacing:2px;margin-bottom:8px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px;margin-bottom:12px}
+.faq summary{cursor:pointer;font:600 17px var(--h)}
+.faq p{color:var(--mute);margin-top:10px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:34px}
+.box.dk{background:var(--ink);color:#fff;border-color:var(--ink)}
+.box.dk .sub{color:#c5cbf0}
+.f{display:grid;gap:10px}
+.f input{width:100%;padding:14px 16px;border:1px solid var(--line);border-radius:14px;font:inherit;background:#fff;color:var(--ink)}
+.t{margin-top:20px;border:1px dashed rgba(255,255,255,.3);border-radius:16px;padding:16px 18px}
+.t summary{cursor:pointer;font:600 16px var(--h)}
+.t ol{margin:12px 0 14px 20px;color:#c5cbf0;font-size:15px}
+.t li{margin-bottom:6px}
+.t code{background:rgba(255,255,255,.12);padding:1px 6px;border-radius:6px;font-size:14px}
+.t .f input{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#fff}
+.t .f input::placeholder{color:#9aa2d6}
+.note{font-size:13px;color:#aeb5e6;margin-top:10px}
+footer{margin-top:80px;background:var(--ink);color:#c5cbf0;padding:32px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+footer .brand{color:#fff;font-size:17px}
+@media(max-width:900px){
+ .hero{grid-template-columns:1fr;padding:36px 22px;gap:32px;border-radius:24px}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .courses,.steps,.quotes,.contact{grid-template-columns:1fr}
+ #menu{display:block}
+ nav ul{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 20px 16px}
+ nav ul.open{display:flex}
+ nav li a{display:block;padding:12px 0}
+ .nav>.btn{display:none}
+ section{padding-top:56px}
+ .box{padding:26px 20px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top" aria-label="S.S Coaching Centre home"><span class="logo">SS</span>S.S Coaching Centre</a>
+  <nav aria-label="Main">
+   <ul id="links">
+    <li><a href="#live">Live class</a></li><li><a href="#courses">Courses</a></li><li><a href="#schedule">Timetable</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li>
+   </ul>
+  </nav>
+  <a class="btn" href="#live">Join live class</a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+ </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+ <div class="hero">
+  <div>
+   <span class="pill">Classes 6–12 · Live &amp; in-centre</span>
+   <h1>Learn with clarity. <em>Score with confidence.</em></h1>
+   <p class="lead">Small batches, daily doubt solving and live classes you can join from anywhere – so every student keeps up and moves ahead.</p>
+   <div class="row"><a class="btn" href="#live">Watch live class</a><a class="btn line" href="#contact">Book a free demo</a></div>
+  </div>
+  <div class="live" id="live">
+   <div class="screen" id="screen"></div>
+   <div class="bar">
+    <div><strong id="ltitle">Live class</strong><small id="lnext"></small></div>
+    <span class="badge" id="badge"><i></i><span id="btxt">Offline</span></span>
+   </div>
+  </div>
+ </div>
+
+ <div class="stats">
+  <div class="stat"><b>6–12</b><span>Classes covered</span></div>
+  <div class="stat"><b>Small</b><span>Batch sizes</span></div>
+  <div class="stat"><b>Daily</b><span>Doubt sessions</span></div>
+  <div class="stat"><b>Weekly</b><span>Tests &amp; reports</span></div>
+ </div>
+</div>
+
+<section id="courses"><div class="wrap">
+ <h2>Courses built around your class</h2><p class="sub">Every batch follows your school board syllabus, with extra practice and regular revision.</p>
+ <div class="courses">
+  <div class="course c1"><div class="ic">∑</div><h3>Foundation</h3><p>Classes 6–8. Strong basics in Maths, Science and English.</p><ul><li>Concept-first teaching</li><li>Worksheets every week</li><li>Morning &amp; evening batches</li></ul></div>
+  <div class="course c2"><div class="ic">✎</div><h3>Board Prep</h3><p>Classes 9–10. All subjects, planned for board exam success.</p><ul><li>Chapter-wise tests</li><li>Previous year papers</li><li>Evening batch</li></ul></div>
+  <div class="course c3"><div class="ic">⚛</div><h3>Senior Secondary</h3><p>Classes 11–12. Science &amp; Commerce with entrance support.</p><ul><li>Physics, Chemistry, Maths</li><li>Deep concept clarity</li><li>Monthly mock tests</li></ul></div>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <h2>How live classes work</h2><p class="sub">Attending is simple – no apps, no logins.</p>
+ <div class="steps">
+  <div class="step"><h3>Open this page</h3><p>Visit the website at class time. The player above switches to “Live now” when sir starts.</p></div>
+  <div class="step"><h3>Learn live</h3><p>Watch on your phone, tablet or laptop and ask doubts during or after the session.</p></div>
+  <div class="step"><h3>Revise anytime</h3><p>Missed a class? Recordings can be shared so you never fall behind.</p></div>
+ </div>
+</div></section>
+
+<section id="schedule"><div class="wrap">
+ <h2>Live class timetable</h2><p class="sub">Timings are updated here whenever there is a change.</p>
+ <div class="scroll"><table>
+  <tr><th>Batch</th><th>Subjects</th><th>Days</th><th>Time</th></tr>
+  <tr><td>Class 6–8</td><td>Maths &amp; Science</td><td>Mon – Fri</td><td>4:00 – 5:00 PM</td></tr>
+  <tr><td>Class 9–10</td><td>All subjects</td><td>Mon – Sat</td><td>5:00 – 6:30 PM</td></tr>
+  <tr><td>Class 11–12</td><td>Physics, Chemistry, Maths</td><td>Mon – Sat</td><td>7:00 – 8:30 PM</td></tr>
+ </table></div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+ <h2>What students and parents say</h2><p class="sub">Sample reviews – replace with real ones from your students.</p>
+ <div class="quotes">
+  <div class="q"><div class="stars">★★★★★</div><p>“Doubts get solved the same day. My confidence in Maths has grown a lot.”</p><b>Student, Class 10</b></div>
+  <div class="q"><div class="stars">★★★★★</div><p>“Weekly tests and progress updates keep us informed about how our child is doing.”</p><b>Parent, Class 8</b></div>
+  <div class="q"><div class="stars">★★★★★</div><p>“Live classes are smooth and clear. I never miss a lecture now.”</p><b>Student, Class 12</b></div>
+ </div>
+</div></section>
+
+<section id="faq"><div class="wrap faq">
+ <h2>Questions, answered</h2><p class="sub">Still unsure? Message us and we will help.</p>
+ <details><summary>Do I need to install an app to attend live classes?</summary><p>No. Open this website on any phone or laptop and the live class plays right on the page.</p></details>
+ <details><summary>Can I try a class before joining?</summary><p>Yes. Book a free demo class using the form below.</p></details>
+ <details><summary>What if I miss a live class?</summary><p>Ask us for the recording or a short revision session.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap contact">
+ <div class="box">
+  <h2>Book a free demo</h2>
+  <p class="sub">Share your details and we will call you back.</p>
+  <form class="f" id="demo">
+   <input name="n" placeholder="Student name" required autocomplete="name">
+   <input name="p" type="tel" placeholder="Phone number" required autocomplete="tel">
+   <input name="c" placeholder="Class (for example, 10th)">
+   <button class="btn dark" type="submit">Send on WhatsApp</button>
+  </form>
+ </div>
+ <div class="box dk">
+  <h2>Visit the centre</h2>
+  <p class="sub">S.S Coaching Centre<br>Your address here, City – PIN<br>Phone: +91 00000 00000<br>Mon – Sat, 8 AM – 9 PM</p>
+  <details class="t">
+   <summary>Teacher setup (for sir)</summary>
+   <ol>
+    <li>In OBS, go to <code>Settings → Stream</code>, choose <b>YouTube – RTMPS</b> and sign in.</li>
+    <li>In YouTube Studio click <code>Go Live</code> (keep visibility <b>Unlisted</b>), then press <code>Start Streaming</code> in OBS.</li>
+    <li>Paste the live link below, or set your channel ID once in <code>LIVE_CONFIG</code> at the top of the script.</li>
+   </ol>
+   <div class="f">
+    <input id="turl" placeholder="YouTube live link or .m3u8 link">
+    <div class="row"><button class="btn" id="tgo" type="button">Preview live</button><button class="btn line" id="tclr" type="button">Clear</button></div>
+   </div>
+   <p class="note">This preview shows only on this device. To show the class to all students, add the link or channel ID to LIVE_CONFIG and upload the file to your website.</p>
+  </details>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><a class="brand" href="#top"><span class="logo">SS</span>S.S Coaching Centre</a><span>© 2026 S.S Coaching Centre. All rights reserved.</span></div></footer>
+
+<script>
+/* ===== Set this once =====
+   youtubeChannelId : your YouTube channel ID (UC...) – the player starts automatically whenever you go live
+   youtubeVideoId   : the ID of one specific live stream or video
+   hlsUrl           : an .m3u8 link if you use Mux / Cloudflare / Livepeer
+*/
+const LIVE_CONFIG = {
+  youtubeChannelId: "",
+  youtubeVideoId: "",
+  hlsUrl: "",
+  title: "Today’s live class",
+  next: "Next class: see the timetable"
+};
+
+const $ = id => document.getElementById(id);
+const OFF = '<div class="off"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="13" height="12" rx="3"/><path d="M16 10l5-3v10l-5-3"/></svg><b>No class is live right now</b>The video starts here automatically when sir goes live.</div>';
+function ytId(u){ const m = String(u).match(/(?:v=|youtu\.be\/|\/live\/|\/embed\/)([A-Za-z0-9_-]{11})/); return m ? m[1] : ""; }
+function load(){ try { return JSON.parse(localStorage.getItem("ss_live") || "null"); } catch(e){ return null; } }
+function save(v){ try { v ? localStorage.setItem("ss_live", JSON.stringify(v)) : localStorage.removeItem("ss_live"); } catch(e){} }
+function on(v){ $("badge").classList.toggle("on", v); $("btxt").textContent = v ? "Live now" : "Offline"; }
+
+function render(){
+  const c = Object.assign({}, LIVE_CONFIG, load() || {});
+  const s = $("screen");
+  $("ltitle").textContent = c.title;
+  $("lnext").textContent = c.next;
+  if (c.hlsUrl) {
+    const v = document.createElement("video");
+    v.controls = true; v.autoplay = true; v.muted = true; v.playsInline = true;
+    s.replaceChildren(v);
+    if (v.canPlayType("application/vnd.apple.mpegurl")) v.src = c.hlsUrl;
+    else {
+      const sc = document.createElement("script");
+      sc.src = "https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js";
+      sc.onload = () => { if (window.Hls && Hls.isSupported()) { const h = new Hls(); h.loadSource(c.hlsUrl); h.attachMedia(v); } };
+      document.head.appendChild(sc);
+    }
+    on(true); return;
+  }
+  let src = "";
+  if (c.youtubeVideoId) src = "https://www.youtube.com/embed/" + c.youtubeVideoId + "?autoplay=1&rel=0";
+  else if (c.youtubeChannelId) src = "https://www.youtube.com/embed/live_stream?channel=" + c.youtubeChannelId + "&autoplay=1&rel=0";
+  if (src) {
+    const f = document.createElement("iframe");
+    f.src = src; f.title = "Live class";
+    f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; f.allowFullscreen = true;
+    s.replaceChildren(f); on(true);
+  } else { s.innerHTML = OFF; on(false); }
+}
+
+$("tgo").onclick = () => {
+  const u = $("turl").value.trim(); if (!u) return;
+  if (/\.m3u8/i.test(u)) save({hlsUrl:u, youtubeVideoId:"", youtubeChannelId:""});
+  else { const id = ytId(u); if (!id) { alert("Please enter a valid YouTube link or .m3u8 link."); return; } save({youtubeVideoId:id, hlsUrl:""}); }
+  render(); $("live").scrollIntoView({behavior:"smooth", block:"center"});
+};
+$("tclr").onclick = () => { save(null); $("turl").value = ""; render(); };
+$("menu").onclick = e => { const o = $("links").classList.toggle("open"); e.currentTarget.setAttribute("aria-expanded", o); };
+$("links").onclick = e => { if (e.target.tagName === "A") { $("links").classList.remove("open"); $("menu").setAttribute("aria-expanded", false); } };
+$("demo").onsubmit = e => {
+  e.preventDefault();
+  const d = new FormData(e.target);
+  const t = "Hello S.S Coaching Centre, I would like a demo class.\nName: " + d.get("n") + "\nPhone: " + d.get("p") + "\nClass: " + (d.get("c") || "-");
+  window.open("https://wa.me/910000000000?text=" + encodeURIComponent(t), "_blank", "noopener");
+};
+render();
+</script>
+</body>
+</html>
